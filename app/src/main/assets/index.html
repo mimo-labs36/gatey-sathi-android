@@ -35,10 +35,10 @@ body.dark .day{color:#f2f7f4}body.dark input,body.dark select{background:#16231f
 .hero:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;right:-48px;top:-62px;background:radial-gradient(circle,#ffd166,#f2a65a);opacity:.55}
 .jump{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 4px}.jump select{font-weight:800}
 @media(max-width:520px){.wrap{padding-left:14px;padding-right:14px}.hero h1{font-size:36px}.day{min-height:60px}.tools{gap:12px}.toolcard{min-height:168px;padding:16px}.event{grid-template-columns:54px 1fr auto}}
-</style></head><body><div id="splash"><div class="splashInner"><div class="splashLogo">ग</div><h1>Gatey Sathi</h1><p>गते साथी</p></div></div><main class="wrap">
+</style></head><body><div id="splash"><div class="splashInner"><img src="icon.svg" alt="Gatey Sathi logo" style="width:104px;height:104px;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.22)"><h1>Gatey Sathi</h1><p>गते साथी</p></div></div><main class="wrap">
 <div class="top"><div class="pill"><button id="enBtn">EN</button><button id="npBtn">NP</button></div><button class="todaybtn" id="todayBtn">Today</button><button class="iconbtn" id="settingsBtn" aria-label="Settings">⚙</button></div>
 <section id="calendar" class="active">
-<div class="hero"><div class="brand">Gatey Sathi · गते साथी</div><div class="weekday" id="heroWeekday"></div><h1 id="heroDate"></h1><div class="ad" id="heroAd"></div><div class="mountains"></div></div>
+<div class="hero"><div class="brand" style="display:flex;align-items:center;gap:10px"><img src="icon.svg" alt="" style="width:42px;height:42px;border-radius:12px"> Gatey Sathi · गते साथी</div><div class="weekday" id="heroWeekday"></div><h1 id="heroDate"></h1><div class="ad" id="heroAd"></div><div class="mountains"></div></div>
 <div class="monthhead"><div><h2 id="monthTitle"></h2><div class="range" id="monthRange"></div></div><div class="arrows"><button id="prev">‹</button><button id="next">›</button></div></div>
 <div class="jump"><select id="monthJump" aria-label="Month"></select><select id="yearJump" aria-label="Year"></select></div><div class="grid" id="grid"></div><div class="muted" id="selected" style="margin-top:10px"></div>
 <h2 class="sectiontitle" id="upcomingTitle"></h2><div class="eventcard" id="upcoming"></div>
