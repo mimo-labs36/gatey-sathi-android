@@ -1,9 +1,10 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-<path android:fillColor="#087F6F" android:pathData="M0,0h108v108h-108z"/>
-<path android:fillColor="#FFD166" android:pathData="M82,10a12,12 0 1,0 0.1,0z"/>
-<path android:fillColor="#DFF7EF" android:pathData="M4,84 L36,50 L52,68 L68,46 L104,84z"/>
-<path android:fillColor="#FFFAF0" android:pathData="M22,18h52a8,8 0 0 1 8,8v54a8,8 0 0 1 -8,8H22a8,8 0 0 1 -8,-8V26a8,8 0 0 1 8,-8z"/>
-<path android:fillColor="#DC143C" android:pathData="M14,26a8,8 0 0 1 8,-8h52a8,8 0 0 1 8,8v12H14z"/>
-<path android:fillColor="#073B35" android:pathData="M34,52h28v7H34zM45,52h7v24h-7z"/>
-<path android:fillColor="#2563EB" android:pathData="M16,94h12v8H16z"/><path android:fillColor="#FFFFFF" android:pathData="M30,94h12v8H30z"/><path android:fillColor="#DC2626" android:pathData="M44,94h12v8H44z"/><path android:fillColor="#16A34A" android:pathData="M58,94h12v8H58z"/><path android:fillColor="#FACC15" android:pathData="M72,94h12v8H72z"/>
+<path android:fillColor="#FFD166" android:pathData="M84,18a10,10 0 1,0 0.1,0z"/>
+<path android:fillColor="#DFF7EF" android:pathData="M8,88 L34,58 L48,74 L64,52 L100,88z"/>
+<path android:fillColor="#FFFAF0" android:pathData="M24,22h60a10,10 0 0 1 10,10v52a10,10 0 0 1 -10,10H24a10,10 0 0 1 -10,-10V32a10,10 0 0 1 10,-10z"/>
+<path android:fillColor="#087F6F" android:pathData="M14,32a10,10 0 0 1 10,-10h60a10,10 0 0 1 10,10v14H14z"/>
+<path android:fillColor="#FFFFFF" android:pathData="M30,15h7v14h-7zM71,15h7v14h-7z"/>
+<path android:fillColor="#DC2626" android:pathData="M28,56h18v8H28zM28,56h8v24h-8zM28,72h18v8H28z"/>
+<path android:fillColor="#073B35" android:pathData="M54,56h24v7H54zM62,63h8v17h-8zM54,73h24v7H54z"/>
+<path android:fillColor="#2563EB" android:pathData="M18,96h13v7H18z"/><path android:fillColor="#FFFFFF" android:pathData="M33,96h13v7H33z"/><path android:fillColor="#DC2626" android:pathData="M48,96h13v7H48z"/><path android:fillColor="#16A34A" android:pathData="M63,96h13v7H63z"/><path android:fillColor="#FACC15" android:pathData="M78,96h13v7H78z"/>
 </vector>
